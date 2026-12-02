@@ -1,1 +1,113 @@
-cGFja2FnZSBjb20uc3JkYy5odzIuY29udHJvbGxlcjsKCmltcG9ydCBjb20uc3JkYy5odzIuZXhjZXB0aW9uLkVudGl0eU5vdEZvdW5kRXhjZXB0aW9uOwppbXBvcnQgY29tLnNyZGMuaHcyLmV4Y2VwdGlvbi5VbmF1dGhvcml6ZWRSZXF1ZXN0RXhjZXB0aW9uOwppbXBvcnQgY29tLnNyZGMuaHcyLm1vZGVsLk1lc3NhZ2U7CmltcG9ydCBjb20uc3JkYy5odzIuc2VjdXJpdHkuSnd0VXRpbDsKaW1wb3J0IGNvbS5zcmRjLmh3Mi5zZWN1cml0eS5Ub2tlblNlcnZpY2U7CmltcG9ydCBjb20uc3JkYy5odzIuc2VydmljZS5NZXNzYWdlU2VydmljZTsKaW1wb3J0IGNvbS5zcmRjLmh3Mi5zZXJ2aWNlLlVzZXJTZXJ2aWNlOwppbXBvcnQgamFrYXJ0YS52YWxpZGF0aW9uLlZhbGlkOwppbXBvcnQgb3JnLnNwcmluZ2ZyYW1ld29yay5iZWFucy5mYWN0b3J5LmFubm90YXRpb24uQXV0b3dpcmVkOwppbXBvcnQgb3JnLnNwcmluZ2ZyYW1ld29yay5kYXRhLmRvbWFpbi5QYWdlOwppbXBvcnQgb3JnLnNwcmluZ2ZyYW1ld29yay5kYXRhLmRvbWFpbi5QYWdlUmVxdWVzdDsKaW1wb3J0IG9yZy5zcHJpbmdmcmFtZXdvcmsuZGF0YS5kb21haW4uUGFnZWFibGU7CmltcG9ydCBvcmcuc3ByaW5nZnJhbWV3b3JrLmh0dHAuSHR0cFN0YXR1czsKaW1wb3J0IG9yZy5zcHJpbmdmcmFtZXdvcmsuaHR0cC5SZXNwb25zZUVudGl0eTsKaW1wb3J0IG9yZy5zcHJpbmdmcmFtZXdvcmsud2ViLmJpbmQuYW5ub3RhdGlvbi4qOwoKQENyb3NzT3JpZ2luKG9yaWdpbnMgPSAiaHR0cDovL2xvY2FsaG9zdDo4MDgxIikKQFJlc3RDb250cm9sbGVyCkBSZXF1ZXN0TWFwcGluZyh2YWx1ZSA9ICIvYXBpL3YxIikKcHVibGljIGNsYXNzIE1lc3NhZ2VDb250cm9sbGVyIHsKCiAgICBAQXV0b3dpcmVkCiAgICBwcml2YXRlIE1lc3NhZ2VTZXJ2aWNlIG1lc3NhZ2VTZXJ2aWNlOwoKICAgIEBBdXRvd2lyZWQKICAgIHByaXZhdGUgVXNlclNlcnZpY2UgdXNlclNlcnZpY2U7CgoKCiAgICAvKioKICAgICAqIENyZWF0ZXMgYSBuZXcgbWVzc2FnZS4KICAgICAqCiAgICAgKiBAcGFyYW0gbWVzc2FnZSBUaGUgbWVzc2FnZSBvYmplY3QgdG8gYmUgY3JlYXRlZC4KICAgICAqIEBwYXJhbSB0b2tlbiBUaGUgSldUIHRva2VuIG9mIHRoZSB1c2VyIGNyZWF0aW5nIHRoZSBtZXNzYWdlLgogICAgICogQHJldHVybiBSZXNwb25zZUVudGl0eSBjb250YWluaW5nIHRoZSBjcmVhdGVkIG1lc3NhZ2UgYW5kIGEgc3RhdHVzIG9mIENSRUFURUQuCiAgICAgKiBAdGhyb3dzIFVuYXV0aG9yaXplZFJlcXVlc3RFeGNlcHRpb24gaWYgdGhlIHVzZXIgaXMgbm90IGF1dGhvcml6ZWQgdG8gcGVyZm9ybSB0aGlzIG9wZXJhdGlvbi4KICAgICAqIEB0aHJvd3MgRW50aXR5Tm90Rm91bmRFeGNlcHRpb24gaWYgdGhlIHVzZXIgaGFzIGJlZW4gZGVsZXRlZC4KICAgICAqLwogICAgQFBvc3RNYXBwaW5nKCIvbWVzc2FnZXMiKQogICAgcHVibGljIFJlc3BvbnNlRW50aXR5PE1lc3NhZ2U+IGNyZWF0ZU1lc3NhZ2UoQFZhbGlkIEBSZXF1ZXN0Qm9keSBNZXNzYWdlIG1lc3NhZ2UsIEBSZXF1ZXN0SGVhZGVyKCJBdXRob3JpemF0aW9uIikgU3RyaW5nIHRva2VuKSB7CiAgICAgICAgLy8gQ2hlY2sgaWYgdGhlIHRva2VuIGlzIGFjdGl2ZQogICAgICAgIGlmICghVG9rZW5TZXJ2aWNlLmlzQWN0aXZlKHRva2VuKSkgewogICAgICAgICAgICB0aHJvdyBuZXcgVW5hdXRob3JpemVkUmVxdWVzdEV4Y2VwdGlvbigiVXNlciBpcyBub3QgYXV0aG9yaXplZCB0byBwZXJmb3JtIHRoaXMgb3BlcmF0aW9uIik7CiAgICAgICAgfQoKICAgICAgICAvLyBHZXQgdGhlIHVzZXJuYW1lIGZyb20gdGhlIHRva2VuCiAgICAgICAgU3RyaW5nIHVzZXJuYW1lID0gSnd0VXRpbC5nZXRVc2VybmFtZSh0b2tlbik7CgogICAgICAgIGlmICh1c2VyU2VydmljZS5maW5kQnlVc2VyTmFtZSh1c2VybmFtZSkgPT0gbnVsbCkgewogICAgICAgICAgICB0aHJvdyBuZXcgRW50aXR5Tm90Rm91bmRFeGNlcHRpb24oIlVzZXIgaGFzIGJlZW4gZGVsZXRlZCIpOwogICAgICAgIH0KCiAgICAgICAgLy8gQSB1c2VyIG1heSBvbmx5IHNlbmQgbWVzc2FnZXMgYXMgdGhlbXNlbHZlczogcmVqZWN0IGEgcmVxdWVzdCB3aG9zZQogICAgICAgIC8vIGZyb21Vc2VyIGRvZXMgbm90IG1hdGNoIHRoZSBhdXRoZW50aWNhdGVkIHVzZXIsIHNvIG5vYm9keSBjYW4KICAgICAgICAvLyBpbXBlcnNvbmF0ZSBhbm90aGVyIHVzZXIgYnkgZm9yZ2luZyB0aGUgc2VuZGVyIGZpZWxkLgogICAgICAgIGlmIChtZXNzYWdlLmdldEZyb21Vc2VyKCkgPT0gbnVsbCB8fCAhdXNlcm5hbWUuZXF1YWxzSWdub3JlQ2FzZShtZXNzYWdlLmdldEZyb21Vc2VyKCkpKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBVbmF1dGhvcml6ZWRSZXF1ZXN0RXhjZXB0aW9uKCJZb3UgY2FuIG9ubHkgc2VuZCBtZXNzYWdlcyBhcyB5b3Vyc2VsZiIpOwogICAgICAgIH0KCiAgICAgICAgTWVzc2FnZSBfbWVzc2FnZSA9IG1lc3NhZ2VTZXJ2aWNlLmNyZWF0ZU1lc3NhZ2UobWVzc2FnZSk7CiAgICAgICAgcmV0dXJuIG5ldyBSZXNwb25zZUVudGl0eTw+KF9tZXNzYWdlLCBIdHRwU3RhdHVzLkNSRUFURUQpOwogICAgfQoKCiAgICAvKioKICAgICAqIEZpbHRlcnMgbWVzc2FnZXMgaW4gdGhlIHVzZXIncyBtYWlsYm94IGJhc2VkIG9uIHRoZSBzcGVjaWZpZWQgY3JpdGVyaWEuCiAgICAgKgogICAgICogQHBhcmFtIHBhZ2UgVGhlIHBhZ2UgbnVtYmVyIHRvIHJldHJpZXZlIChkZWZhdWx0IGlzIDApLgogICAgICogQHBhcmFtIHNpemUgVGhlIG51bWJlciBvZiBtZXNzYWdlcyBwZXIgcGFnZSAoZGVmYXVsdCBpcyAxMCkuCiAgICAgKiBAcGFyYW0gZmllbGQgVGhlIGZpZWxkIHRvIGZpbHRlciBieSAob3B0aW9uYWwpLgogICAgICogQHBhcmFtIHZhbHVlIFRoZSB2YWx1ZSB0byBmaWx0ZXIgYnkgKG9wdGlvbmFsKS4KICAgICAqIEBwYXJhbSB0eXBlIFRoZSB0eXBlIG9mIG1lc3NhZ2VzIHRvIGZpbHRlci4gaW5ib3ggb3Igb3V0Ym94CiAgICAgKiBAcGFyYW0gdG9rZW4gVGhlIEpXVCB0b2tlbiBvZiB0aGUgdXNlciByZXF1ZXN0aW5nIHRoZSBtZXNzYWdlcy4KICAgICAqIEByZXR1cm4gUmVzcG9uc2VFbnRpdHkgY29udGFpbmluZyBhIHBhZ2Ugb2YgZmlsdGVyZWQgbWVzc2FnZXMuCiAgICAgKiBAdGhyb3dzIFVuYXV0aG9yaXplZFJlcXVlc3RFeGNlcHRpb24gaWYgdGhlIHVzZXIgaXMgbm90IGF1dGhvcml6ZWQgdG8gcGVyZm9ybSB0aGlzIG9wZXJhdGlvbi4KICAgICAqIEB0aHJvd3MgRW50aXR5Tm90Rm91bmRFeGNlcHRpb24gaWYgdGhlIHVzZXIgaGFzIGJlZW4gZGVsZXRlZC4KICAgICAqLwogICAgQEdldE1hcHBpbmcoIi9tYWlsYm94IikKICAgIHB1YmxpYyBSZXNwb25zZUVudGl0eTxQYWdlPE1lc3NhZ2U+PiBmaWx0ZXJNZXNzYWdlcygKICAgICAgICAgICAgQFJlcXVlc3RQYXJhbShkZWZhdWx0VmFsdWUgPSAiMCIpIGludCBwYWdlLAogICAgICAgICAgICBAUmVxdWVzdFBhcmFtKGRlZmF1bHRWYWx1ZSA9ICIxMCIpIGludCBzaXplLAogICAgICAgICAgICBAUmVxdWVzdFBhcmFtKHJlcXVpcmVkID0gZmFsc2UpIFN0cmluZyBmaWVsZCwKICAgICAgICAgICAgQFJlcXVlc3RQYXJhbShyZXF1aXJlZCA9IGZhbHNlKSBTdHJpbmcgdmFsdWUsCiAgICAgICAgICAgIEBSZXF1ZXN0UGFyYW0gU3RyaW5nIHR5cGUsCiAgICAgICAgICAgIEBSZXF1ZXN0SGVhZGVyKCJBdXRob3JpemF0aW9uIikgU3RyaW5nIHRva2VuKSB7CiAgICAgICAgaWYgKCFUb2tlblNlcnZpY2UuaXNBY3RpdmUodG9rZW4pKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBVbmF1dGhvcml6ZWRSZXF1ZXN0RXhjZXB0aW9uKCJQbGVhc2UgbG9naW4gZmlyc3QiKTsKICAgICAgICB9CgogICAgICAgIFN0cmluZyB1c2VybmFtZSA9IEp3dFV0aWwuZ2V0VXNlcm5hbWUodG9rZW4pOwoKICAgICAgICBpZiAodXNlclNlcnZpY2UuZmluZEJ5VXNlck5hbWUodXNlcm5hbWUpID09IG51bGwpIHsKICAgICAgICAgICAgdGhyb3cgbmV3IEVudGl0eU5vdEZvdW5kRXhjZXB0aW9uKCJVc2VyIGhhcyBiZWVuIGRlbGV0ZWQiKTsKICAgICAgICB9CgogICAgICAgIFBhZ2VhYmxlIHBhZ2VhYmxlID0gUGFnZVJlcXVlc3Qub2YocGFnZSwgc2l6ZSk7CiAgICAgICAgUGFnZTxNZXNzYWdlPiBtYWlsYm94TWVzc2FnZXMgPSBtZXNzYWdlU2VydmljZS5maW5kTWFpbGJveEJ5RmllbGRBbmRWYWx1ZSh1c2VybmFtZSwgdHlwZSwgZmllbGQsIHZhbHVlLCBwYWdlYWJsZSk7CgogICAgICAgIHJldHVybiBSZXNwb25zZUVudGl0eS5vayhtYWlsYm94TWVzc2FnZXMpOwogICAgfQoKfQo=
+package com.srdc.hw2.controller;
+
+import com.srdc.hw2.exception.EntityNotFoundException;
+import com.srdc.hw2.exception.UnauthorizedRequestException;
+import com.srdc.hw2.model.Message;
+import com.srdc.hw2.security.JwtUtil;
+import com.srdc.hw2.security.TokenService;
+import com.srdc.hw2.service.MessageService;
+import com.srdc.hw2.service.UserService;
+import jakarta.validation.Valid;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+@CrossOrigin(origins = "http://localhost:8081")
+@RestController
+@RequestMapping(value = "/api/v1")
+public class MessageController {
+
+    private static final int DEFAULT_PAGE_SIZE = 10;
+    private static final int MAX_PAGE_SIZE = 100;
+
+    @Autowired
+    private MessageService messageService;
+
+    @Autowired
+    private UserService userService;
+
+
+
+    /**
+     * Creates a new message.
+     *
+     * @param message The message object to be created.
+     * @param token The JWT token of the user creating the message.
+     * @return ResponseEntity containing the created message and a status of CREATED.
+     * @throws UnauthorizedRequestException if the user is not authorized to perform this operation.
+     * @throws EntityNotFoundException if the user has been deleted.
+     */
+    @PostMapping("/messages")
+    public ResponseEntity<Message> createMessage(@Valid @RequestBody Message message, @RequestHeader("Authorization") String token) {
+        // Check if the token is active
+        if (!TokenService.isActive(token)) {
+            throw new UnauthorizedRequestException("User is not authorized to perform this operation");
+        }
+
+        // Get the username from the token
+        String username = JwtUtil.getUsername(token);
+
+        if (userService.findByUserName(username) == null) {
+            throw new EntityNotFoundException("User has been deleted");
+        }
+
+        // A user may only send messages as themselves: reject a request whose
+        // fromUser does not match the authenticated user, so nobody can
+        // impersonate another user by forging the sender field.
+        if (message.getFromUser() == null || !username.equalsIgnoreCase(message.getFromUser())) {
+            throw new UnauthorizedRequestException("You can only send messages as yourself");
+        }
+
+        Message _message = messageService.createMessage(message);
+        return new ResponseEntity<>(_message, HttpStatus.CREATED);
+    }
+
+
+    /**
+     * Filters messages in the user's mailbox based on the specified criteria.
+     *
+     * @param page The page number to retrieve (default is 0).
+     * @param size The number of messages per page (default is 10).
+     * @param field The field to filter by (optional).
+     * @param value The value to filter by (optional).
+     * @param type The type of messages to filter. inbox or outbox
+     * @param token The JWT token of the user requesting the messages.
+     * @return ResponseEntity containing a page of filtered messages.
+     * @throws UnauthorizedRequestException if the user is not authorized to perform this operation.
+     * @throws EntityNotFoundException if the user has been deleted.
+     */
+    @GetMapping("/mailbox")
+    public ResponseEntity<Page<Message>> filterMessages(
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "10") int size,
+            @RequestParam(required = false) String field,
+            @RequestParam(required = false) String value,
+            @RequestParam String type,
+            @RequestHeader("Authorization") String token) {
+        if (!TokenService.isActive(token)) {
+            throw new UnauthorizedRequestException("Please login first");
+        }
+
+        String username = JwtUtil.getUsername(token);
+
+        if (userService.findByUserName(username) == null) {
+            throw new EntityNotFoundException("User has been deleted");
+        }
+
+        // PageRequest.of throws IllegalArgumentException (HTTP 500) for a
+        // negative page or a non-positive size, and an unbounded size lets
+        // a caller ask for the whole mailbox in one page. Clamp instead so
+        // a bad ?page= / ?size= value degrades to a valid page.
+        int safePage = Math.max(page, 0);
+        int safeSize = size <= 0 ? DEFAULT_PAGE_SIZE : Math.min(size, MAX_PAGE_SIZE);
+        Pageable pageable = PageRequest.of(safePage, safeSize);
+        Page<Message> mailboxMessages = messageService.findMailboxByFieldAndValue(username, type, field, value, pageable);
+
+        return ResponseEntity.ok(mailboxMessages);
+    }
+
+}
